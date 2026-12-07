@@ -144,7 +144,7 @@ export const RECIPES = {
     shots: [
       { id: 'intro', boot: 0, steps: INTRO_MID, settle: 0, alt: 'The intro: the member card being issued in the dark, a status line ticking through what membership covers' },
       { id: 'hero', fresh: true, steps: [], alt: 'Built by us. Looked after by us. — the black member card on a chrome plinth against a lit rock wall' },
-      { id: 'globe', steps: [['y', 800]], settle: 4500, alt: 'Built in Kuala Lumpur. Kept online everywhere. — the night side of the globe, with backups, SSL and security updates landing' },
+      { id: 'globe', steps: [['y', 800]], settle: 4500, alt: 'Built in Kuala Terengganu. Kept online everywhere. — the night side of the globe, with backups, SSL and security updates landing' },
       { id: 'tube', steps: [['y', 2835]], settle: 2500, alt: 'One card for every site we look after: the card inside a turning tube of the studio’s work' },
       { id: 'figures', steps: [['y', 4455]], settle: 1200, alt: 'Plain terms, written down: the plan figures scrubbing past on bone' },
       { id: 'support', steps: [['y', 5950]], settle: 2500, alt: 'Priority support. A person, not a ticket. — over a tilted screen of SmoothSail' },
