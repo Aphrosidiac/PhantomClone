@@ -87,6 +87,7 @@ body:not([data-route='home']) .stage { pointer-events: none; }
 @keyframes eq { from { opacity: .2; } to { opacity: 1; } }
 .blurb { grid-column: 7 / span 2; width: clamp(200px, 20vw, 220px); }
 .clocks { grid-column: 9 / span 2; display: grid; grid-template-columns: 8px auto auto; column-gap: 7px; row-gap: 1px; align-items: center; justify-content: start; }
+.clocks > span { white-space: nowrap; }
 .clocks > span:nth-child(3), .clocks > span:nth-child(6) { padding-left: 14px; font-variant-numeric: tabular-nums; }
 .clock-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
 .clock-arrow { width: 7px; height: 7px; opacity: .3; }

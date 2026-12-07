@@ -47,7 +47,7 @@ To see production routing, run `npx wrangler pages dev dist --port 8788` after a
 |---|---|---|
 | `/` | FF Dev Studio — Custom websites, designed and built in Malaysia | Organization, Person (founder), WebSite, CollectionPage with an ItemList of every project |
 | `/projects/<slug>` | `<Title> — <type> \| FF Dev Studio`, shortened to fit about 65 characters | ItemPage + BreadcrumbList, CreativeWork (the site itself: live URL, client, year, keywords, and `isBasedOn` for recreations) |
-| `/about` | About — one studio in Kuala Lumpur | AboutPage + Person |
+| `/about` | About — one studio in Kuala Terengganu | AboutPage + Person |
 | `/about/approach` | Approach — nine steps from brief to launch | WebPage + BreadcrumbList |
 | `/pricing` | Website pricing in Malaysia, from RM1,000 | Service with an OfferCatalog: the three bands as min/max `PriceSpecification`, the care plans as monthly `UnitPriceSpecification`. Figures are parsed from `PRICING` and are never typed by hand. |
 | `/faq` | Website questions: cost, timing, ownership | FAQPage whose Question/Answer text is built from the same `FAQ` entries as the visible page (`src/data.js`). Every answer restates a fact from SERVICE_ARCHITECTURE.md. Linked from every footer. |

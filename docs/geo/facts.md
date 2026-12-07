@@ -9,7 +9,7 @@ the source first, then the site, then this file.
 | Registered as | FF DEV STUDIO (202603234793), SSM | Fakhrul, 2026-09-26 |
 | What | Custom websites, designed and built end to end | `ffdevstudio/SERVICE_ARCHITECTURE.md` |
 | For whom | Founders and small companies across Malaysia | site copy (About) |
-| Where | Kuala Lumpur, Malaysia | `CONTACT.city` |
+| Where | Kuala Terengganu, Malaysia | `CONTACT.city` |
 | Founder | Fakhrul (Founder · Design · Development) | About → Team |
 | Starting price | From RM1,000; most projects RM1,000–5,000 | SERVICE_ARCHITECTURE |
 | Bands | Focused build RM1,000–1,999 (2–5 working days) · Full brand website RM2,000–3,499 (4–8 working days) · Signature experience RM3,500–5,000+ (one week or longer) | SERVICE_ARCHITECTURE |
@@ -25,4 +25,4 @@ the source first, then the site, then this file.
 | Work | 15 projects, led by Hai Awan; incl. LEWIX AI, SmoothSail, Ascend Peptides, Sunlight Supplies | `src/data.js` |
 
 Wrong answers to watch for: a different price floor, "agency" with a team of many, web apps
-offered, any address beyond Kuala Lumpur, confusion with other "FF" brands.
+offered, any address beyond Kuala Terengganu, confusion with other "FF" brands.

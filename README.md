@@ -32,7 +32,7 @@ Requires Node 20+. WebGL2 is required for the grid; browsers without it are sent
 | **About** | Studio tab (hero, zones, clients strip with each brand's own logo, the studio, the team) and Approach tab (nine-step process, what every build includes). |
 | **Pricing** | The three estimating bands as panels, managed-care plans as rows and terms, laid out on About's row system. Transcribed from FF's `SERVICE_ARCHITECTURE.md`, never invented. |
 | **Contact** | Overlay from "Let's Talk" or `/contact`. A 7-question brief form; Submit delivers it through `/api/brief` (email to the studio + an FF Ops lead), and falls back to pre-filled **email / WhatsApp** buttons only when delivery fails — see [docs/BRIEF.md](docs/BRIEF.md). |
-| **Header** | Mark, sound toggle (currently disabled: hidden, see `SOUND_AVAILABLE` in `src/sound.js`), studio line, Kuala Lumpur clock + the visitor's own time, Let's Talk. |
+| **Header** | Mark, sound toggle (currently disabled: hidden, see `SOUND_AVAILABLE` in `src/sound.js`), studio line, Kuala Terengganu clock + the visitor's own time, Let's Talk. |
 
 ## Project layout
 

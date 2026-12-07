@@ -36,7 +36,7 @@ const org = () => ({
   slogan: 'Custom websites, designed and built end to end.',
   logo: { '@type': 'ImageObject', url: abs('/logo.png'), width: 512, height: 512 },
   image: abs(DEFAULT_IMAGE.src),
-  description: `A studio in Kuala Lumpur that designs and builds custom websites for founders and small companies across Malaysia. ${FLAGSHIP_LINE}`,
+  description: `A studio in Kuala Terengganu that designs and builds custom websites for founders and small companies across Malaysia. ${FLAGSHIP_LINE}`,
   email: CONTACT.email,
   telephone: CONTACT.wa.replace('https://wa.me/', '+'),
   contactPoint: {
@@ -51,7 +51,7 @@ const org = () => ({
 });
 const founder = () => ({
   '@type': 'Person', '@id': FOUNDER, name: 'Fakhrul', url: abs('/about'), jobTitle: 'Founder · Design · Development',
-  description: 'Founder of FF Dev Studio in Kuala Lumpur; designs and builds its websites.', worksFor: { '@id': ORG },
+  description: 'Founder of FF Dev Studio in Kuala Terengganu; designs and builds its websites.', worksFor: { '@id': ORG },
   knowsAbout: ['Web design', 'Frontend development', 'WebGL', 'Motion design'],
 });
 const website = () => ({ '@type': 'WebSite', '@id': WEBSITE, url: abs('/'), name: SITE_NAME, alternateName: 'ffdev.studio', inLanguage: 'en', publisher: { '@id': ORG } });
@@ -72,7 +72,7 @@ export function seoFor(route) {
   switch (route.name) {
     case 'home': {
       const title = 'FF Dev Studio — Custom websites, designed and built in Malaysia';
-      const description = 'Custom websites for founders and small companies across Malaysia, designed and built by FF Dev Studio in Kuala Lumpur. See the work running. From RM1,000.';
+      const description = 'Custom websites for founders and small companies across Malaysia, designed and built by FF Dev Studio in Kuala Terengganu. See the work running. From RM1,000.';
       return {
         ...base, path: '/', title, description,
         graph: [...core(), webpage('CollectionPage', '/', title, description, {
@@ -89,7 +89,7 @@ export function seoFor(route) {
       if (!p) return seoFor({ name: '404' });
       const path = `/projects/${p.slug}`;
       const title = fit(65, `${p.title} — ${p.type} | FF Dev Studio`, `${p.title} — ${p.type}`, `${p.title} | FF Dev Studio`);
-      const description = fit(160, `${p.statement} ${p.type} by FF Dev Studio, ${p.year}.`, `${p.statement} By FF Dev Studio, Kuala Lumpur.`, `${p.statement} By FF Dev Studio.`, p.statement);
+      const description = fit(160, `${p.statement} ${p.type} by FF Dev Studio, ${p.year}.`, `${p.statement} By FF Dev Studio, Kuala Terengganu.`, `${p.statement} By FF Dev Studio.`, p.statement);
       const cover = media(p)?.cover;
       const image = { src: `/media/${p.slug}/og.jpg`, alt: cover?.alt || `${p.title} — ${p.type}` };
       return {
@@ -127,8 +127,8 @@ export function seoFor(route) {
         return { ...base, path, title, description, graph: [...core(), webpage('WebPage', path, title, description, { breadcrumb: crumbs([['About', '/about'], ['Approach', path]]) })] };
       }
       const path = '/about';
-      const title = 'About — one studio in Kuala Lumpur | FF Dev Studio';
-      const description = 'FF Dev Studio designs and builds custom websites in Kuala Lumpur: research catalogues, store builders, wedding platforms and AI products across Malaysia.';
+      const title = 'About — one studio in Kuala Terengganu | FF Dev Studio';
+      const description = 'FF Dev Studio designs and builds custom websites in Kuala Terengganu: research catalogues, store builders, wedding platforms and AI products across Malaysia.';
       return { ...base, path, title, description, graph: [...core(), webpage('AboutPage', path, title, description, { about: { '@id': ORG }, breadcrumb: crumbs([['About', path]]) })] };
     }
     case 'pricing': {

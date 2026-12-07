@@ -145,7 +145,7 @@ export function about(tab = 'studio') {
     <div class="band" style="margin-top:80px">${['ff-frames', 'ff-shoots', 'ascend-peptides'].map((s) => `<img src="${media(pick(s)).rows.find((r) => r.kind === 'trio').items[0].sm}" alt="" loading="lazy">`).join('')}</div>
     <section class="a-row a-block" style="padding-bottom:40px"><h2 class="mono">Clients</h2><div class="content"><p class="statement reveal">${split('Research catalogues, store builders, wedding platforms and AI products — each one designed and built here.')}</p></div></section>
     <ul class="clients">${CLIENTS.map(([name, logo, kind]) => `<li>${logo ? `<img class="client-logo${kind ? ` client-logo--${kind}` : ''}" src="${logo}" alt="${esc(name)}" loading="lazy">` : esc(name)}</li>`).join('')}</ul>
-    <section class="a-row a-block" style="padding-bottom:0;margin-top:150px"><p class="mono">Our Studio</p><div class="content"><h2 class="sub-title" style="font-size:clamp(2rem,3vw,3rem);text-transform:none">One studio, in Kuala Lumpur</h2></div></section>
+    <section class="a-row a-block" style="padding-bottom:0;margin-top:150px"><p class="mono">Our Studio</p><div class="content"><h2 class="sub-title" style="font-size:clamp(2rem,3vw,3rem);text-transform:none">One studio, in Kuala Terengganu</h2></div></section>
     <div class="studios">
       <div class="mark">${MARK}</div>
       <div class="addr mono">FF Dev Studio<br>${CONTACT.address.map(esc).join('<br>')}<br><span style="opacity:.6">${esc(CONTACT.legalName)} (${esc(CONTACT.regNo)})</span></div>

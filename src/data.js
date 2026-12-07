@@ -304,7 +304,7 @@ export const CONTACT = {
   email: 'hello@ffdev.studio',
   whatsapp: '+60 13 907 8719',
   wa: 'https://wa.me/60139078719',
-  city: 'Kuala Lumpur, MY',
+  city: 'Kuala Terengganu, MY',
   // where the studio is based, shown in the footer, About and the legal pages (city only, no street address)
   address: ['Kuala Terengganu', 'Terengganu, Malaysia'],
   // SSM business registration
@@ -427,7 +427,7 @@ export const FAQ = [
   },
   {
     id: 'location', q: 'Where is FF Dev Studio based?',
-    a: [`FF Dev Studio is a web design studio in Kuala Lumpur, Malaysia, working with founders and small companies across the country. Projects run over WhatsApp and email, so you do not need to be in Kuala Lumpur.`],
+    a: [`FF Dev Studio is a web design studio in Kuala Terengganu, Malaysia, working with founders and small companies across the country. Projects run over WhatsApp and email, so you do not need to be in Kuala Terengganu.`],
   },
   {
     id: 'start', q: 'How do I start a project?',
